@@ -1,0 +1,22 @@
+# Welcome to the Steamdeck Ultimate Windows 11 Guide
+
+Currently, the current recommended version of Windows 11 is 22H2
+
+The recommended method to install Windows is to either install it onto the internal Solid State Drive, or connect an external Solid State Drive. For a quick tutorial on this, please follow the YouTube guide here(note: you will need at least 1 USB flash drive): [Steam Deck | Setting up Dual Boot with Windows and SteamOS!](https://youtu.be/3Pfo_q4agCw)
+
+Using a microSD is **NOT recommended** for installation of Windows. You can see more about that below*
+
+After installing Windows, please install all the latest drivers from Valve. Follow all of their instructions, located here: [Steam Deck - Windows Resources](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
+
+Once you have done all of that, please move onto the additional Wiki Pages.
+
+
+
+
+* microSD on Windows I think can be summed up in 3 major issues:
+
+1. The blocks get corrupted after too much writing(really these devices aren't meant to write to so often). Even if the blocks don't get corrupted, the operating system files are at a much higher risk to fail a write and get corrupted. Once you have corrupt system files, you might as well start over(sure you can do sfc /scannow or dism /online etc to try and fix the issue, but it's still just duct tape on a burst pipe).
+
+2. Windows is inherently terrible at managing your microSD hardware. You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
+
+3. microSDs are inherently terrible at random read/write processes, which Windows uses frequently.
