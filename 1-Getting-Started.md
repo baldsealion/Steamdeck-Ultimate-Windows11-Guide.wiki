@@ -2,7 +2,7 @@
 
 Currently, the current recommended version of Windows 11 is 22H2
 
-The recommended method to install Windows is to either install it onto the internal Solid State Drive, or connect an external Solid State Drive. For a quick tutorial on this, please follow the YouTube guide here(note: you will need at least 1 USB flash drive): 
+The recommended method to install Windows is to either install it onto the internal Solid State Drive, or connect an external Solid State Drive. For a quick tutorial on this, please follow the YouTube guide here(**NOTE:** you will need at least 1 USB flash drive): 
 
 [Steam Deck | Setting up Dual Boot with Windows and SteamOS!](https://youtu.be/3Pfo_q4agCw)
 
