@@ -17,7 +17,9 @@ Once you have done all of that, please move onto the additional Wiki Pages.
 
 
 
-*microSD on Windows I think can be summed up in 3 major issues:
+*If you read all of the below information and still want to proceed with a microSD install, I cannot assist you in doing so, or really assist in support
+
+microSD on Windows I think can be summed up in 3 major issues:
 
 1. The blocks get corrupted after too much writing(really these devices aren't meant to write to so often). Even if the blocks don't get corrupted, the operating system files are at a much higher risk to fail a write and get corrupted. Once you have corrupt system files, you might as well start over(sure you can do sfc /scannow or dism /online etc to try and fix the issue, but it's still just duct tape on a burst pipe).
 
