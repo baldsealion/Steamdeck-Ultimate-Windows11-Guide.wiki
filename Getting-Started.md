@@ -2,11 +2,15 @@
 
 Currently, the current recommended version of Windows 11 is 22H2
 
-The recommended method to install Windows is to either install it onto the internal Solid State Drive, or connect an external Solid State Drive. For a quick tutorial on this, please follow the YouTube guide here(note: you will need at least 1 USB flash drive): [Steam Deck | Setting up Dual Boot with Windows and SteamOS!](https://youtu.be/3Pfo_q4agCw)
+The recommended method to install Windows is to either install it onto the internal Solid State Drive, or connect an external Solid State Drive. For a quick tutorial on this, please follow the YouTube guide here(note: you will need at least 1 USB flash drive): 
+
+[Steam Deck | Setting up Dual Boot with Windows and SteamOS!](https://youtu.be/3Pfo_q4agCw)
 
 Using a microSD is **NOT recommended** for installation of Windows. You can see more about that below*
 
-After installing Windows, please install all the latest drivers from Valve. Follow all of their instructions, located here: [Steam Deck - Windows Resources](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
+After installing Windows, please install all the latest drivers from Valve. Follow all of their instructions, located here: 
+
+[Steam Deck - Windows Resources](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
 
 Once you have done all of that, please move onto the additional Wiki Pages.
 
