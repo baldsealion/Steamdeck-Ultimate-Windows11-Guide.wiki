@@ -12,7 +12,7 @@ After installing Windows, please install all the latest drivers from Valve. Foll
 
 [Steam Deck - Windows Resources](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
 
-Once you have done all of that, please move onto the additional Wiki Pages.
+
 
 
 
