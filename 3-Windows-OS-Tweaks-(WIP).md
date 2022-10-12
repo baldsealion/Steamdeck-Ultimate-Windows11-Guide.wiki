@@ -19,7 +19,7 @@ All you do is simply download the software, run it and click the button to block
 [GRC Software - InControl](https://www.grc.com/incontrol.htm)
 
 # Disabling Windows Telemetry(and all Windows Updates -- OPTIONAL)
-As previously mentioned, if you would like to disable updates entirely, or just block Windows Telemetry, or both, you can use O&O Shutup to do so. Note that disabling security updates, does increase the security risk on your Steamdeck.
+As previously mentioned, if you would like to disable updates entirely, or just block Windows Telemetry, or both, you can use O&O Shutup to do so. Note that disabling Windows updates entirely, does increase the security risk on your Steamdeck.
 
 Download, install and run O&O Shutup. Search in the top-right for Telemetry and toggle all to be blocked. Do the same for automatic updates if you would like:
 
