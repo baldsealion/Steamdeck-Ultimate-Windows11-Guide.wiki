@@ -19,7 +19,7 @@ After installing Windows, please install all the latest drivers from Valve. Foll
 
 
 
-*If you read all of the below information and still want to proceed with a microSD install, I cannot assist you in doing so, or really assist in support
+**If you read all of the below information and still want to proceed with a microSD install, I cannot assist you in doing so, or really assist in support**(ex. I cannot help troubleshoot your random BSODs)
 
 microSD on Windows I think can be summed up in 3 major issues:
 
