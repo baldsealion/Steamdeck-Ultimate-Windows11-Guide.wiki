@@ -1,5 +1,11 @@
 This section will go over specific Windows Operating System tweaks that are necessary for the system to function well
 
+# Adjust Scaling
+In Windows, the default Scale is set to 125% - this will result in some windows not fully being displayed on screen. 
+
+Right-click the Desktop background and choose **Display Settings** 
+Change **Scale** from 125% to 100%
+
 # Fix Sleep Mode - Disabling Hibernation
 Hibernation is unnecessary, consumes space and can cause issues with Sleep mode on the Steamdeck. Run Command Prompt as Administrator and enter the following:
 
