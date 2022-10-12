@@ -1,0 +1,17 @@
+This section will go over specific Windows Operating System tweaks that are necessary for the system to function well
+
+# Fix Sleep Mode - Disabling Hibernation
+Hibernation is unnecessary, consumes space and can cause issues with Sleep mode on the Steamdeck. Run Command Prompt as Administrator and enter the following:
+
+`powercfg.exe -hibernate off`
+
+# Disabling Windows Upgrades/Feature Updates
+Windows has in the past had a history of breaking Valve's drivers(ex. Audio Drivers broken in 22H2). Valve usually provides an updated driver, but it is not an immediate thing. To be safe, it is likely best to use InControl to disable feature updates using InControl. All you do is simply download the software, run it and click the button to block updates. No further action is necessary. This will not stop Windows Security Updates from installing(if wanted, use O&O Shutup for that, discussed below):
+
+[GRC Software - InControl](https://www.grc.com/incontrol.htm)
+
+# Disabling Windows Telemetry(and all Windows Updates -- OPTIONAL)
+As previously discussed, if you would like to disable updates entirely, or just block Windows Telemetry, or both, you can use O&O Shutup to do so. Download, install and run O&O Shutup. Search in the top-right for Telemetry and toggle all to be blocked. Do the same for automatic updates if you would like:
+
+[O&O Shutup 10++](https://www.oo-software.com/en/shutup10)
+
