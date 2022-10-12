@@ -1,1 +1,1 @@
-Please follow the entire Wiki 
+Please review and follow the all Wiki Pages on the right-hand menu
