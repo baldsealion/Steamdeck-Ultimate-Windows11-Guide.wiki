@@ -1,4 +1,4 @@
-# Welcome to the Steamdeck Ultimate Windows 11 Guide
+# Windows 11 Installation Information
 
 Currently, the current recommended version of Windows 11 is 22H2
 
@@ -7,6 +7,8 @@ The recommended method to install Windows is to either install it onto the inter
 [Steam Deck | Setting up Dual Boot with Windows and SteamOS!](https://youtu.be/3Pfo_q4agCw)
 
 Using a microSD is **NOT recommended** for installation of Windows. You can see more about that below*
+
+# Valve's Official SteamDeck Drivers
 
 After installing Windows, please install all the latest drivers from Valve. Follow all of their instructions, located here: 
 
