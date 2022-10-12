@@ -1,1 +1,0 @@
-Please review and follow the all Wiki Pages on the right-hand menu in order
