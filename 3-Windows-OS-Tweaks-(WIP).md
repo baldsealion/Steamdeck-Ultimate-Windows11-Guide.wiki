@@ -12,7 +12,7 @@ Hibernation is unnecessary, consumes space and can cause issues with Sleep mode 
 `powercfg.exe -hibernate off`
 
 # Disabling User Account Control(OPTIONAL)
-This is optional because it can pose a security risk. This prevents constant pop-ups when installing software, which can make the Steamdeck experience in Windows much more enjoyable.
+This is optional because it can pose a security risk. This prevents constant pop-ups when installing software, or when launching any programs that have to "Run as Administrator". However, this can make the Steamdeck experience in Windows much more enjoyable.
 
 Open **Control Panel > User Accounts > User Accounts > Change User Account Control Settings**
 Change the slider all the way down to the bottom to **Never Notify** - Click **OK** and reboot to take effect
