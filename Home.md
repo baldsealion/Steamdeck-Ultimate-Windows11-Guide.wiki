@@ -1,1 +1,1 @@
-Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
+Please follow the entire Wiki 
