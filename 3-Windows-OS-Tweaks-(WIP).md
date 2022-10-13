@@ -11,6 +11,12 @@ Hibernation is unnecessary, consumes space and can cause issues with Sleep mode 
 
 `powercfg.exe -hibernate off`
 
+# Replace On-Screen Keyboard with Touch Keyboard
+
+Download and run the latest version, right-click the file and choose "Run as Administrator"
+
+[ReplaceOSK Releases](https://github.com/Lulech23/ReplaceOSK/releases)
+
 # Disabling User Account Control(OPTIONAL)
 This is optional because it can pose a security risk. This prevents constant pop-ups when installing software, or when launching any programs that have to "Run as Administrator". However, this can make the Steamdeck experience in Windows much more enjoyable.
 
