@@ -1,4 +1,4 @@
-# My Games Look Blurry
+# Games Look Blurry
 
 You have three options:
 
