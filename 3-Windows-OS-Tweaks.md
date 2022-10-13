@@ -11,6 +11,15 @@ Hibernation is unnecessary, consumes space and can cause issues with Sleep mode 
 
 `powercfg.exe -hibernate off`
 
+# Reduce Fan Noise
+
+You can reduce fan noise by setting the idle minimum to 0% - Run Command Prompt as Administrator and enter the following:
+
+`PowerCfg /SETACVALUEINDEX SCHEME\_CURRENT SUB\_PROCESSOR IDLEDISABLE 000`
+
+`PowerCfg /SETACTIVE SCHEME\_CURRENT`
+
+
 # Replace On-Screen Keyboard with Touch Keyboard
 
 Download and run the latest version, right-click the file and choose "Run as Administrator"
