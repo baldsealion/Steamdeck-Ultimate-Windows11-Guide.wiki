@@ -32,7 +32,10 @@ microSD on Windows I think can be summed up in 3 major issues:
 
 Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest:
 
-## SteamDeck Built-in eMMC 64GB 
+## Internal NVME - Samsung PM991A 1TB
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/NVME_SamsungPM991A_DiskMark64.png)
+
+## SteamDeck Stock eMMC 64GB 
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/eMMC_DiskMark64.png)
 
 ## External USB - SanDisk
