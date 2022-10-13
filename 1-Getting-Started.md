@@ -39,7 +39,7 @@ Here are some technical performance benchmarks for you to digest:
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/ExternalSSD_DiskMark64.jpg)
 
 ## microSD - Integral Ultima Pro Benchmark
-https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png)
 
 ## microSD - SanDisk Ultra (not Extreme)
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskUltra_DiskMark64.png)
