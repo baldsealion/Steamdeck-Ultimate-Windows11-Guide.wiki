@@ -39,8 +39,6 @@ Below are some technical performance benchmarks using CrystalDiskMark from the S
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/ExternalSSD_DiskMark64.jpg)
 
 ## microSD - Integral Ultima Pro
-**NOTE:** RND4K settings are different here than others
-
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png)
 
 ## microSD - Samsung Evo Select
