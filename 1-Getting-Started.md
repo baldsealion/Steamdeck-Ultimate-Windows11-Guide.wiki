@@ -41,5 +41,11 @@ Here are some technical performance benchmarks from the SteamDeck Windows commun
 ## microSD - Integral Ultima Pro
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png)
 
+## microSD - Samsung Evo Select
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SamsunEvoSelect_DiskMark64.png)
+
+## microSD - SanDisk Extreme
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskExtreme_DiskMark64.png)
+
 ## microSD - SanDisk Ultra (not Extreme)
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskUltra_DiskMark64.png)
