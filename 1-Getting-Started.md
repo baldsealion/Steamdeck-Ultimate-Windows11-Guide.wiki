@@ -32,13 +32,13 @@ microSD on Windows I think can be summed up in 3 major issues:
 
 Here are some technical performance benchmarks from the SteamDeck Windows community for you to digest:
 
-## SteamDeck Built-in eMMC 64GB Benchmark
+## SteamDeck Built-in eMMC 64GB 
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/eMMC_DiskMark64.png)
 
-## External SSD via USB Benchmark
+## External USB - SanDisk
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/ExternalSSD_DiskMark64.jpg)
 
-## microSD - Integral Ultima Pro Benchmark
+## microSD - Integral Ultima Pro
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png)
 
 ## microSD - SanDisk Ultra (not Extreme)
