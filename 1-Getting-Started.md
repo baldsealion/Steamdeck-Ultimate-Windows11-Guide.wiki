@@ -49,5 +49,5 @@ Below are some technical performance benchmarks using CrystalDiskMark from the S
 ## microSD - SanDisk Extreme
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskExtreme_DiskMark64.png)
 
-## microSD - SanDisk Ultra (not Extreme)
+## microSD - SanDisk Ultra
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskUltra_DiskMark64.png)
