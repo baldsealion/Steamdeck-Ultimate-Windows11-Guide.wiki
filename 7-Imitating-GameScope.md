@@ -8,6 +8,8 @@ After installing, make sure the app is closed, then import the registry file und
 
 [HWiNFO Registry Settings](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/HWInfo%20Settings/HWiNFO64_settings.reg)
 
+Re-open the application after imported
+
 # RTSS Setup
 
 Download the latest RivaTuner Statistics Server, link below:
