@@ -27,10 +27,10 @@ microSD on Windows I think can be summed up in 3 major issues:
 
 2. Windows is inherently terrible at managing your microSD hardware. You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
 
-3. microSDs are inherently terrible at random read/write processes, which Windows uses frequently.
+3. Your bottleneck will always be your microSD. microSDs are inherently terrible at random read/write processes, which Windows uses frequently.
 
 
-Here are some technical performance benchmarks from the SteamDeck Windows community for you to digest:
+Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest:
 
 ## SteamDeck Built-in eMMC 64GB 
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/eMMC_DiskMark64.png)
