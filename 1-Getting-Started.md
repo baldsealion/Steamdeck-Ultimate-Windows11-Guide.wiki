@@ -16,7 +16,7 @@ After installing Windows, please install all the latest drivers from Valve. Foll
 
 
 
-
+# Why microSD is a Bad Idea
 
 
 ***If you read all of the below information and still want to proceed with a microSD install, I cannot assist you in doing so, or really assist in support**(ex. I cannot help troubleshoot your random BSODs)
@@ -28,3 +28,18 @@ microSD on Windows I think can be summed up in 3 major issues:
 2. Windows is inherently terrible at managing your microSD hardware. You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
 
 3. microSDs are inherently terrible at random read/write processes, which Windows uses frequently.
+
+
+Here are some technical performance benchmarks for you to digest:
+
+## SteamDeck Built-in eMMC 64GB Benchmark
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/eMMC_DiskMark64.png)
+
+## External SSD via USB Benchmark
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/ExternalSSD_DiskMark64.jpg)
+
+## microSD - Integral Ultima Pro Benchmark
+https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png
+
+## microSD - SanDisk Ultra (not Extreme)
+![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskUltra_DiskMark64.png)
