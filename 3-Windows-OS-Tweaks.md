@@ -46,5 +46,24 @@ Download, install and run O&O Shutup. Search in the top-right for Telemetry and 
 
 [O&O Shutup 10++](https://www.oo-software.com/en/shutup10)
 
+# Remove/Disable Windows Defender Completely(OPTIONAL)
+Major security risk -- so entirely optional. For this I won't provide "easy" instructions because it's not recommended for the average user, but the instructions below will do this(disabling Real-Time protection stuff in normal Windows, won't completely disable it):
+
+Boot into Safe Mode and open Registry Editor
+
+Navigate to HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Service
+
+Change the following folders key "Start" DWORD to value "4"
+
+Sense
+WdBoot
+WdFilter
+WdNisDrv
+WdNisSvc
+WinDefend
+
+Once done restart back to normal boot
+
+
 
 
