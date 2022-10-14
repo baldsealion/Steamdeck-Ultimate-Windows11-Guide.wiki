@@ -30,7 +30,7 @@ microSD on Windows I think can be summed up in 3 major issues:
 3. Your bottleneck will always be your microSD. microSDs are inherently terrible at random read/write processes, which Windows uses frequently.
 
 
-Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest(Note that not all benchmarks were performed with the same specifications):
+Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest(**NOTE:** Not all benchmarks were performed with the same specifications):
 
 ## Internal NVME - Samsung PM991A 1TB
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/NVME_SamsungPM991A_DiskMark64.png)
