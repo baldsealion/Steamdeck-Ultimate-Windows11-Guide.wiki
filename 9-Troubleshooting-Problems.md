@@ -16,3 +16,11 @@ You have three options:
 Make sure you have the latest drivers for the WLAN chipset, download the corresponding version for your Windows version from Microsoft's Catalog below:
 
 [Microsoft Update Catalog - Realtek 8822CE Wireless LAN](https://www.catalog.update.microsoft.com/Search.aspx?q=Realtek+8822CE+Wireless+LAN+)
+
+Open and extract the download
+
+Go into **Device Manager** and go to **Network Adapters > RealTek 8822CE Wireless LAN 802.11ac PCI-E-NIC** and right-click > **Update Driver**
+
+Choose **Browse Ny Computer for Drivers** and point to the extracted folder and install
+
+
