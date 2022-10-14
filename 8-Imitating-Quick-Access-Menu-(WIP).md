@@ -13,7 +13,9 @@ Open **Custom Resolution Utility** and click the **Import** button, browse to th
 
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/CRU_1.png)
 
-Once you have imported the file, click the OK button at the bottom of **Custom Resolution Utility**, it will then close and you need to restart your computer for it to take effect
+Once you have imported the file, click the OK button at the bottom of **Custom Resolution Utility**, it will then close and you need to restart your computer for it to take effect. 
+
+
 
 # TDP Adjustment Setup
 
