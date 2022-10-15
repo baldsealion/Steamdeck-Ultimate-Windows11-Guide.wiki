@@ -13,6 +13,9 @@ No!
 
 Although you will constantly be told to do this by Youtubers, they are in-fact, generally not following the latest and greatest tested methods! For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-microsd-is-a-bad-idea)
 
+## *What about an External Solid State Drive ?*
+
+Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 slot and not a USB Flash Drive(this will perform same or worse than microSD)
 
 ## *How is the gaming performance in Windows versus SteamOS ?*
 
