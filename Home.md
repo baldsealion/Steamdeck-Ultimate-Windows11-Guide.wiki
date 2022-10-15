@@ -39,7 +39,7 @@ You can still follow 99%(guestimation) of this guide with Windows 10. There are 
 * Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience
 * Typically we have found that Windows 11 provides better touch accuracy
 * Touch keyboard that moves apps out of the way instead of overlaying them
-* Better support/compatibility for Bluetooth.
+* Better support/compatibility for Bluetooth
 * Future-proofing -- Microsoft has in the past locked gaming features behind newer Operating Systems(like making Direct X 12 only work on Windows 10)
 
 ## *Will installing Windows modify my BIOS, or mess up my hardware ?* 
