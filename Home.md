@@ -34,9 +34,13 @@ Yes.
 
 ## *Why Windows 11? Why Not Windows 10 ?*
 
-You can still follow 99%(guestimation) of this guide with Windows 10.
+You can still follow 99%(guestimation) of this guide with Windows 10. There are a few reasons though why Windows 11 was chosen:
 
-Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience. Typically we have found that Windows 11 provides better touch accuracy, a touch keyboard that moves apps out of the way instead of overlaying them and better support for Bluetooth. 
+* Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience
+* Typically we have found that Windows 11 provides better touch accuracy
+* Touch keyboard that moves apps out of the way instead of overlaying them
+* Better support/compatibility for Bluetooth.
+* Future-proofing -- Microsoft has in the past locked gaming features behind newer Operating Systems(like making Direct X 12 only work on Windows 10)
 
 ## *Will installing Windows modify my BIOS, or mess up my hardware ?* 
 
