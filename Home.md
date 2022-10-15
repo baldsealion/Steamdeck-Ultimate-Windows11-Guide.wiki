@@ -87,22 +87,29 @@ microSD on Windows I think can be summed up in 3 major issues:
 Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest(**NOTE:** Not all benchmarks were performed with the same specifications):
 
 **Internal NVME - Samsung PM991A 1TB**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/NVME_SamsungPM991A_DiskMark64.png)
 
 **SteamDeck Stock eMMC 64GB**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/eMMC_DiskMark64.png)
 
 **External USB - SanDisk**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/ExternalSSD_DiskMark64.jpg)
 
 **microSD - Integral Ultima Pro**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/IntegralUltimaPro_DiskMark64.png)
 
 **microSD - Samsung Evo Select**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SamsunEvoSelect_DiskMark64.png)
 
 **microSD - SanDisk Extreme**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskExtreme_DiskMark64.png)
 
 **microSD - SanDisk Ultra**
+
 ![](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/blob/main/Wiki/Images/SanDiskUltra_DiskMark64.png)
