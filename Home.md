@@ -59,11 +59,18 @@ No, you can check here to see if this guide is outdated and incorrect and it is 
 
 ## *Can you Dual Boot ?* 
 
-Yes, if your hard drive is 256GB or 512GB(or greater), please proceed to follow the guide.
+Yes, if your hard drive is 256GB or 512GB(or greater), please proceed to follow the guide
+
+## *If I Dual Boot, what happens to SteamOS?*
+
+As long as the Dual Boot process is successfully performend, SteamOS will remain intact
+
+## *How do I access SteamOS after Windows is installed?*
+Windows will add itself to the Bootloader and make itself the primary boot option. This means that when the device is powered on or rebooted, it will automatically load into Windows. To get into SteamOS, with the device powered off, hold Volume - & Power, this will access the boot menu, you can use the D-Pad to select SteamOS and A to launch it 
 
 ## *Can I still Dual Boot if I have the 64GB version of the SteamDeck ?* 
 
-Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can find a way around this(such as a custom build of Windows), then you can install it side-by-side, with very little space left.
+Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can find a way around this(such as a custom build of Windows), then you can install it side-by-side, with very little space left
 
 ## *How else can I install Windows if I only have 64GB ?* 
 
