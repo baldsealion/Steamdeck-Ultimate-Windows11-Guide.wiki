@@ -19,7 +19,7 @@ Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 
 
 ## *Are there any recommended External Solid State Drives ?*
 
-Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not):
+Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750):
 
 * Samsung T7 external
 * WD SN350
