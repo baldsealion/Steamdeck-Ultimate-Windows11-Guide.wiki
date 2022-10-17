@@ -92,7 +92,7 @@ Be warned that if you do this, you will not be able to perform any SteamOS firmw
 
 microSD on Windows I think can be summed up in 3 major issues:
 
-* The blocks get corrupted after too much writing(really these devices aren't meant to write to so often). Even if the blocks don't get corrupted, the operating system files are at a much higher risk to fail a write and get corrupted. Once you have corrupt system files, you might as well start over(sure you can do sfc /scannow or dism /online etc to try and fix the issue, but it's still just duct tape on a burst pipe).
+* Typical life expectancy will be 3-6 months with regular use. Why? The blocks get corrupted after too much writing(really these devices aren't meant to write to so often). Even if the blocks don't get corrupted, the operating system files are at a much higher risk to fail a write and get corrupted. Once you have corrupt system files, you might as well start over(sure you can do sfc /scannow or dism /online etc to try and fix the issue, but it's still just duct tape on a burst pipe).
 
 * Windows is inherently terrible at managing your microSD hardware. You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
 
