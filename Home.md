@@ -11,7 +11,7 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 
 No!
 
-Although you will constantly be told to do this by Youtubers, they are in-fact, generally not following the latest and greatest tested methods! For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-microsd-is-a-bad-idea)
+Although you will constantly be told to do this by Youtubers & "Gaming Journalists" they are in-fact, generally not following the latest and greatest tested methods! For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-microsd-is-a-bad-idea)
 
 ## *What about an External Solid State Drive ?*
 
