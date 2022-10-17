@@ -17,6 +17,14 @@ Although you will constantly be told to do this by Youtubers, they are in-fact, 
 
 Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 slot and not a USB Flash Drive(this will perform same or worse than microSD)
 
+## *Are there any recommended External Solid State Drives ?*
+
+Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not):
+
+* Samsung T7 external
+* WD SN350
+* Team group Vulcan ZForce
+
 ## *How is the gaming performance in Windows versus SteamOS ?*
 
 This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. 
