@@ -96,7 +96,7 @@ microSD on Windows I think can be summed up in 3 major issues:
 
 * **Windows is inherently terrible at managing your microSD hardware.** You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
 
-* **Your bottleneck will always be your microSD.** Solid State Drives have a large cache to store data(similar to how your system's RAM behaves) before it is permanently written, microSDs have a much smaller cache. This makes their performance worse. Additionally, they are inherently terrible at random read/write processes, which Windows uses frequently. 
+* **Your bottleneck will always be your microSD.** Solid State Drives have a large cache to store data(similar to how your system's RAM behaves) before it is permanently written, microSDs have a much smaller cache. This is part of the reason their performance is worse. Additionally, they are inherently terrible at random read/write processes, which Windows uses frequently. 
 
 
 Below are some technical performance benchmarks using CrystalDiskMark from the SteamDeck Windows community for you to digest(**NOTE:** Not all benchmarks were performed with the same specifications):
