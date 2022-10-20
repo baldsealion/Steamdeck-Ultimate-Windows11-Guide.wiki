@@ -3,8 +3,8 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 # !! Disclaimer & FAQ !! - PLEASE READ BEFORE PROCEEDING!
 
 ## **Disclaimer: PLEASE READ**
-* This guide is a personal reference material that you can choose to follow at your own risk - and the risk of your hardware.
-* I am not responsible for any damage that this may or may not cause.
+* This guide is a community provided reference material that you can choose to follow at your own risk - and the risk of your hardware.
+* I / We are not responsible for any damage that this may or may not cause. Typically in this guide, warning is given on specific tasks that have risk.
 
 
 ## *Should I use a microSD for Windows ?*
