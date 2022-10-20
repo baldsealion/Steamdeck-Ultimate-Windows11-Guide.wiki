@@ -7,9 +7,9 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 * I / We are not responsible for any damage that this may or may not cause. Typically in this guide, warning is given on specific tasks that have risk.
 
 
-## *Should I use a microSD for Windows ?*
+## *Should I use a microSD for Windows Operating System?*
 
-No!
+No! (You can of course, use a microSD for storage for games)
 
 Although you will constantly be told to do this by Youtubers & "Gaming Journalists" they are in-fact, generally not following the latest and greatest tested methods! For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-microsd-is-a-bad-idea)
 
