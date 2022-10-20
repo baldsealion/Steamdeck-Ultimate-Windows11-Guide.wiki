@@ -19,7 +19,7 @@ Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 
 
 ## *Are there any recommended External Solid State Drives ?*
 
-Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750):
+Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750– this is likely an enclosure compatibility issue more than a drive issue):
 
 * Samsung T7 external
 * WD SN350
@@ -31,7 +31,7 @@ This will vary based on a lot of factors(what other apps you have included in Wi
 
 ## *How is Battery Life in Windows versus SteamOS ?*
 
-Again this will vary based on your system, but if you follow this guide, very comparable! I don't have any fancy benchmarks to show you here, just personal experience.
+Again this will vary based on your system, but if you follow this guide, very comparable! I don't have any fancy benchmarks to show you here, just personal & community testing experience.
 
 ## *Is there fan control for Windows ?*
 
