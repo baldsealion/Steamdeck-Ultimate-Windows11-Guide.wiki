@@ -11,7 +11,7 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 
 I absolutely **cannot** recommend that a microSD be used for Windows Operating System (You can of course, use a microSD for storage for games)
 
-Some have argued about this with me-- and that's fine, you don't need to follow this guide then, or pick and choose what you want to follow. It is after all, your Deck. I won't however assist in troubleshooting your performance problems or Operating System issues if you choose to use a microSD-- you are on your own.
+Some have argued about this with me-- and that's fine, you don't need to follow this guide then, or pick and choose what you want to follow. It is after all, *your SteamDeck*. I won't however assist in troubleshooting your performance problems or Operating System issues if you choose to use a microSD-- you are on your own.
 
 For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why I Believe microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-i-believe-microsd-is-a-bad-idea)
 
