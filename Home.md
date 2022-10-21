@@ -9,9 +9,11 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 
 ## *Should I use a microSD for Windows Operating System?*
 
-No! (You can of course, use a microSD for storage for games)
+I absolutely **cannot** recommend that a microSD be used for Windows Operating System (You can of course, use a microSD for storage for games)
 
-Although you will constantly be told to do this by Youtubers & "Gaming Journalists" they are in-fact, generally not following the latest and greatest tested methods! For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-microsd-is-a-bad-idea)
+Some have argued about this with me-- and that's fine, you don't need to follow this guide then, or pick and choose what you want to follow. It is after all, your Deck. I won't however assist in troubleshooting your performance problems or Operating System issues if you choose to use a microSD-- you are on your own.
+
+For the long answer as to *why*, see the bottom article of bottom of this page(or right here): [Why microSD is a Bad Idea](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki#why-i-believe-microsd-is-a-bad-idea)
 
 ## *What about an External Solid State Drive ?*
 
@@ -85,14 +87,14 @@ Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can f
 Be warned that if you do this, you will not be able to perform any SteamOS firmware updates, this includes the SteamOS dock(there have been reports of people that have successfully "flashed" the firmware without SteamOS, but it is a risky process and this guide will not be covering that). You will need to erase the SteamDeck partition completely before proceeding with Windows install. This guide will not cover that process, but if you use G-Parted or another similar Partition Tool, then you can erase the SteamOS partition and proceed to install Windows with a USB Flash Drive.
 
 
-# Why microSD is a Bad Idea
+# Why I Believe microSD is a Bad Idea
 
 
 ***If you read all of the below information and still want to proceed with a microSD install, I cannot assist you in doing so, or really assist in support**(ex. I cannot help troubleshoot your random BSODs)
 
 microSD on Windows I think can be summed up in 3 major issues:
 
-* **Typical life expectancy will be 3-6 months with regular use as Windows Operating System.** Why? The cells get corrupted after too much writing. Now you would wonder -- but this is just Flash Memory, isn't that what a Solid State Drive is? Yes-- but the behavior in which they write to their individual cells is different. For a Solid State Drive, it is designed so that each cell is written to evenly, so everyone participates, resulting in a long healthy life. With a microSD, it is designed so that it writes to any free available space it sees first, making it much more common to overwrite the same cells over and over. With Windows having so many disk writes happening, your card can be rendered useless over a short period of time. 
+* **Typical life expectancy will be 3-6 months with regular use as Windows Operating System.** Why? The cells get corrupted after too much writing. Now you would wonder -- but this is just Flash Memory, isn't that what a Solid State Drive is? Yes-- but the behavior in which they write to their individual cells is different. For a Solid State Drive, it is designed so that each cell is written to evenly, so everyone participates, resulting in a long healthy life. With a microSD, it is designed so that it writes to any free available space it sees first, making it much more common to overwrite the same cells over and over. With Windows having so many disk writes happening, your card can be rendered useless over a short period of time. Windows on Deck has been a thing for about 5 months now. All YouTube guides will tell you to install on a microSD card. I have seen and spoken to at least 10 people in this exact scenario. 
 
 * **Windows is inherently terrible at managing your microSD hardware.** You will get occasional, unwanted ejects. If your operating system is on it, it's time for a complete system crash!(ex. BSOD, unexpected reboot, etc). Some drivers work better than others, but this is definitely a Windows issue.
 
