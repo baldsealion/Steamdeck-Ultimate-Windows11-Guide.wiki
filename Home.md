@@ -6,6 +6,15 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 * This guide is a community provided reference material that you can choose to follow at your own risk - and the risk of your hardware.
 * I / We are not responsible for any damage that this may or may not cause. Typically in this guide, warning is given on specific tasks that have risk.
 
+## *Why Windows 11? Why Not Windows 10 ?*
+
+You can still follow 99%(guestimation) of this guide with Windows 10. There are a few reasons though why Windows 11 was chosen:
+
+* Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience
+* Typically we have found that Windows 11 provides better touch accuracy
+* Touch keyboard that moves apps out of the way instead of overlaying them
+* Better support/compatibility for Bluetooth
+* Future-proofing -- Microsoft has in the past locked gaming features behind newer Operating Systems(like making Direct X 12 only work on Windows 10)
 
 ## *Should I use a microSD for Windows Operating System?*
 
@@ -44,16 +53,6 @@ No! You can however, set the fan to 0% idle, which will make it quiet, this is c
 Yes. 
 * Windows GPU drivers at this time do not have hardware codecs, which means game streaming performance is not as good as SteamOS when using things like SteamLink, Moonlight, Parsec, etc to a host machine. 
 * You cannot use the SteamDeck as a remote streaming host. Windows also doesn't have full control of all CPU cores, or GPU clocks. You can however, modify refresh rate and TDP, more about that later in the guide.
-
-## *Why Windows 11? Why Not Windows 10 ?*
-
-You can still follow 99%(guestimation) of this guide with Windows 10. There are a few reasons though why Windows 11 was chosen:
-
-* Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience
-* Typically we have found that Windows 11 provides better touch accuracy
-* Touch keyboard that moves apps out of the way instead of overlaying them
-* Better support/compatibility for Bluetooth
-* Future-proofing -- Microsoft has in the past locked gaming features behind newer Operating Systems(like making Direct X 12 only work on Windows 10)
 
 ## *Will installing Windows modify my BIOS, or mess up my hardware ?* 
 
