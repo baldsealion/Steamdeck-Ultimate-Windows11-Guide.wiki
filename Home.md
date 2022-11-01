@@ -40,7 +40,7 @@ Per a community member, he had tested on 4 different external drives and confirm
 
 ## *How is the gaming performance in Windows versus SteamOS ?*
 
-This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. Some games can run faster in SteamOS thanks to pre-cached shaders, but you can also implement this using something like [DXVK async](https://github.com/Sporif/dxvk-async) in Windows. 
+This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. Some games can run faster in SteamOS thanks to pre-cached shaders, but you can also implement this using something like [DXVK in Windows](https://www.reddit.com/r/pcgaming/comments/mlfcsc/a_guide_to_dxvk_on_windows/) 
 
 ## *How is Battery Life in Windows versus SteamOS ?*
 
