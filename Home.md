@@ -8,7 +8,9 @@ Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
 
 ## *Why Windows 11? Why Not Windows 10 ?*
 
-You can still follow 99%(guestimation) of this guide with Windows 10. There are a few reasons though why Windows 11 was chosen:
+You can still follow 99%(guestimation) of this guide with Windows 10. If you plan to play FIFA 23 or Valorant, use Windows 10, as they do not work on Windows 11.
+
+There are a few reasons though why Windows 11 was chosen:
 
 * Windows 11 is the SteamDeck Windows Community's more popular choice from testing experience
 * Typically we have found that Windows 11 provides better touch accuracy
@@ -38,7 +40,7 @@ Per a community member, he had tested on 4 different external drives and confirm
 
 ## *How is the gaming performance in Windows versus SteamOS ?*
 
-This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. 
+This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. Some games can run faster in SteamOS thanks to pre-cached shaders, but you can also implement this using something like [DXVK async](https://github.com/Sporif/dxvk-async) in Windows. 
 
 ## *How is Battery Life in Windows versus SteamOS ?*
 
@@ -79,7 +81,7 @@ Windows will add itself to the Bootloader and make itself the primary boot optio
 
 ## *Can I still Dual Boot if I have the 64GB version of the SteamDeck ?* 
 
-Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can find a way around this(such as a custom build of Windows), then you can install it side-by-side, with very little space left
+Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can find a way around this(such as a custom build of Windows), then you can install it side-by-side, with very little space left. You could also try Windows 10 instead.
 
 ## *How else can I install Windows if I only have 64GB ?* 
 
