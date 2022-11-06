@@ -48,7 +48,7 @@ Again this will vary based on your system, but if you follow this guide, very co
 
 ## *Is there fan control for Windows ?*
 
-No! You can however, set the fan to 0% idle, which will make it quiet, this is covered in the "Windows OS Tweaks" section of the guide.
+No! You can however, set the fan to 0% idle, which can make it quieter, but it is now where near the level of control that SteamOS has. This is covered in the "Windows OS Tweaks" section of the guide.
 
 ## *Is there anything that SteamOS can do that Windows cannot ?*
 
