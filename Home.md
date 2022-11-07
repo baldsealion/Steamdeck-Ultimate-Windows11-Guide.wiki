@@ -81,7 +81,7 @@ Windows will add itself to the Bootloader and make itself the primary boot optio
 
 ## *Can I still Dual Boot if I have the 64GB version of the SteamDeck ?* 
 
-Unfortunately, Windows 11 requires a minimum of 52GB of free space. If you can find a way around this(such as a custom build of Windows), then you can install it side-by-side, with very little space left. You could also try Windows 10 instead.
+Unfortunately, SteamOS needs a minimum of 32GB, it's nearly impossible to fit both on the 64GB model. You could clone SteamOS to a micro SD, then wipe Windows. This is a lengthy procedure, there is a video about this here - [SteamOS on a Micro SD Card](https://www.youtube.com/watch?v=tdvWciCo4xk&t)
 
 ## *How else can I install Windows if I only have 64GB ?* 
 
