@@ -48,12 +48,12 @@ Again this will vary based on your system, but if you follow this guide, very co
 
 ## *Is there fan control for Windows ?*
 
-No! You can however, set the fan to 0% idle, which can make it quieter, but it is now where near the level of control that SteamOS has. This is covered in the "Windows OS Tweaks" section of the guide.
+Yes! However, it is in an experimental phase and cannot monitor the GPU temperature, only CPU, so use at your own risk(but in testing, there haven't been any issues). This is provided by [Ayufan's SteamDeck Tools](https://github.com/ayufan-research/steam-deck-tools/releases)
 
 ## *Is there anything that SteamOS can do that Windows cannot ?*
 
 Yes. 
-* Windows GPU drivers at this time do not have hardware codecs, which means game streaming performance is not as good as SteamOS when using things like SteamLink, Moonlight, Parsec, etc to a host machine. 
+<!---* Windows GPU drivers at this time do not have hardware codecs, which means game streaming performance is not as good as SteamOS when using things like SteamLink, Moonlight, Parsec, etc to a host machine.--->
 * You cannot use the SteamDeck as a remote streaming host. Windows also doesn't have full control of all CPU cores, or GPU clocks. You can however, modify refresh rate and TDP, more about that later in the guide.
 
 ## *Will installing Windows modify my BIOS, or mess up my hardware ?* 
