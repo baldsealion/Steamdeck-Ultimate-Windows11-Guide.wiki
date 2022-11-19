@@ -48,7 +48,7 @@ Again this will vary based on your system, but if you follow this guide, very co
 
 ## *Is there fan control for Windows ?*
 
-Yes! However, it is in an experimental phase and cannot monitor the GPU temperature, only CPU, so use at your own risk(but in testing, there haven't been any issues). This is provided by [Ayufan's SteamDeck Tools](https://github.com/ayufan-research/steam-deck-tools/releases)
+Yes! This is covered in Section 1.6 of this guide. However, it is in an experimental phase so use at your own risk(but in testing, there haven't been any issues). This is provided by [Ayufan's SteamDeck Tools](https://github.com/ayufan-research/steam-deck-tools)
 
 ## *Is there anything that SteamOS can do that Windows cannot ?*
 
