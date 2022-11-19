@@ -40,7 +40,7 @@ Per a community member, he had tested on 4 different external drives and confirm
 
 ## *How is the gaming performance in Windows versus SteamOS ?*
 
-This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. Some games can run faster in SteamOS thanks to pre-cached shaders, but you can also implement this using something like [DXVK in Windows](https://www.reddit.com/r/pcgaming/comments/mlfcsc/a_guide_to_dxvk_on_windows/) 
+This will vary based on a lot of factors(what other apps you have included in Windows outside of this guide, what build of Windows you are using, etc) but typically in community testing, benchmarks perform similar, if not better, than their SteamOS counterparts. Some games can run faster in SteamOS thanks to pre-cached shaders, but you can also implement this using something like [DXVK in Windows](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.7-Quality-of-Life-Improvements#dxvk-vulkan-rendering-on-windows) 
 
 ## *How is Battery Life in Windows versus SteamOS ?*
 
@@ -54,7 +54,7 @@ Yes! This is covered in Section 1.6 of this guide. However, it is in an experime
 
 Yes. 
 <!---* Windows GPU drivers at this time do not have hardware codecs, which means game streaming performance is not as good as SteamOS when using things like SteamLink, Moonlight, Parsec, etc to a host machine.--->
-* You cannot use the SteamDeck as a remote streaming host. Windows also doesn't have full control of all CPU cores, or GPU clocks. You can however, modify refresh rate and TDP, more about that later in the guide.
+* You cannot use the SteamDeck in Windows as a remote streaming host(but you can use it as a streaming client). Windows cannot modify GPU clocks currently. You can however, modify Refresh Rate, TDP, Framerate & disable SMT-- more about that later in the guide.
 
 ## *Will installing Windows modify my BIOS, or mess up my hardware ?* 
 
@@ -77,7 +77,8 @@ Yes, if your hard drive is 256GB or 512GB(or greater), please proceed to follow 
 As long as the Dual Boot process is successfully performend, SteamOS will remain intact
 
 ## *How do I access SteamOS after Windows is installed?*
-Windows will add itself to the Bootloader and make itself the primary boot option. This means that when the device is powered on or rebooted, it will automatically load into Windows. To get into SteamOS, with the device powered off, hold Volume - & Power, this will access the boot menu, you can use the D-Pad to select SteamOS and A to launch it 
+
+Windows will add itself to the Bootloader and make itself the primary boot option. This means that when the device is powered on or rebooted, it will automatically load into Windows. To get into SteamOS, with the device powered off, hold ``Volume - & Power``, this will access the boot menu, you can use the D-Pad to select SteamOS and A to launch it 
 
 ## *Can I still Dual Boot if I have the 64GB version of the SteamDeck ?* 
 
