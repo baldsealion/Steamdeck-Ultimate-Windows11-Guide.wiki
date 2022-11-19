@@ -74,7 +74,7 @@ Yes, if your hard drive is 256GB or 512GB(or greater), please proceed to follow 
 
 ## *If I Dual Boot, what happens to SteamOS?*
 
-As long as the Dual Boot process is successfully performend, SteamOS will remain intact
+As long as the Dual Boot process is successfully performed, SteamOS will remain intact. There have been some instances where SteamOS could no longer boot after Windows was installed, but you can use the Image Recovery tool and perform a re-install(not re-image) to fix
 
 ## *How do I access SteamOS after Windows is installed?*
 
