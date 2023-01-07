@@ -30,6 +30,16 @@ For the long answer as to *why*, see the bottom article of bottom of this page(o
 
 Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 slot and not a USB Flash Drive(this will perform same or worse than microSD)
 
+## *Are there any issues with External Solid State Drives?*
+
+Yes. 
+
+* If you try to unplug power or plug in power while running Windows on the external ssd, your system will lock up
+
+* You must use Windows To Go instead of the main Windows Home/Pro installation
+
+* If you are connected through a dock, your bandwidth for throughout may be limited to 5GBps, I have not seen any docks that go beyond this for the Deck
+
 ## *Are there any recommended External Solid State Drives ?*
 
 Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750– this is likely an enclosure compatibility issue more than a drive issue):
