@@ -34,7 +34,7 @@ Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 
 
 Yes. 
 
-* If you try to unplug power or plug in power while running Windows on the external ssd, your system will lock up
+* If you try to unplug power or plug in power while running Windows on the external ssd, your system will lock up. There is no work-around, other than shutting your system down
 
 * You must use Windows To Go instead of the main Windows Home/Pro installation
 
