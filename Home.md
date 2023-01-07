@@ -34,7 +34,7 @@ Yes, that can work ok, as long as you mean an actualy Solid State Drive with m2 
 
 Yes. 
 
-* If you try to unplug power or plug in power while running Windows on the external ssd, your system will lock up. There is no work-around, other than shutting your system down
+* If your External SSD is connected to a hub/dock and connected to the charger, when you disconnect the charger, it is likely that Windows will freeze. Possible work-arounds would be sleeping the device first before disconnecting the charger cable, though this has limited success. Possibly more successful would be to hibernate the device first instead of sleep.
 
 * You must use Windows To Go instead of the main Windows Home/Pro installation
 
