@@ -38,7 +38,7 @@ Yes.
 
 * You must use Windows To Go instead of the main Windows Home/Pro installation
 
-* If you are connected through a dock, your bandwidth for throughout may be limited to 5GBps, I have not seen any docks that go beyond this for the Deck
+* If you are connected through a dock made for the Steam Deck, most likely your bandwidth for throughout may be limited to 5GBps. This is a very YMMV situation, but something to be aware of and will vary based on the dock's technical specifications.
 
 ## *Are there any recommended External Solid State Drives ?*
 
