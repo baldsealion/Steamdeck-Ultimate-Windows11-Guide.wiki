@@ -42,7 +42,7 @@ Yes.
 
 ## *Are there any recommended External Solid State Drives ?*
 
-Per a community member, he had tested on 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750– this is likely an enclosure compatibility issue more than a drive issue):
+Really, the Steam Deck should be compatible with any external solid state drives. However if you're looking for a specific model, a community member had 4 different external drives and confirmed these 3 are compatible(the 4th was not, model was WD SN750– this is likely an enclosure compatibility issue more than a drive issue):
 
 * Samsung T7 external
 * WD SN350
