@@ -1,4 +1,8 @@
-Welcome to the Steamdeck-Ultimate-Windows11-Guide wiki!
+**# LEGACY wiki -- DEPRECATED-- **
+**Please use the new web-based guide [https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/](https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/)**
+
+**This wiki will no longer receive updates**
+
 
 # !! Disclaimer & FAQ !! - PLEASE READ BEFORE PROCEEDING!
 
