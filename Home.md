@@ -1,5 +1,5 @@
-#LEGACY wiki -- DEPRECATED--
-#Please use the new web-based guide [https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/](https://baldsealion.github.io/Steam-Deck-#Ultimate-Windows-Guide/)
+# LEGACY wiki -- DEPRECATED--
+# Please use the new web-based guide [https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/](https://baldsealion.github.io/Steam-Deck-# Ultimate-Windows-Guide/)
 
 **This wiki will no longer receive updates**
 
