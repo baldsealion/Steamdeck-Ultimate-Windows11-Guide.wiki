@@ -1,10 +1,10 @@
-**# LEGACY wiki -- DEPRECATED-- **
-**Please use the new web-based guide [https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/](https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/)**
+#** LEGACY wiki -- DEPRECATED-- **
+#**Please use the new web-based guide [https://baldsealion.github.io/Steam-Deck-Ultimate-Windows-Guide/](https://baldsealion.github.io/Steam-Deck-#Ultimate-Windows-Guide/)**
 
 **This wiki will no longer receive updates**
 
 
-# !! Disclaimer & FAQ !! - PLEASE READ BEFORE PROCEEDING!
+## !! Disclaimer & FAQ !! - PLEASE READ BEFORE PROCEEDING!
 
 ## **Disclaimer: PLEASE READ**
 * This guide is a community provided reference material that you can choose to follow at your own risk - and the risk of your hardware.
